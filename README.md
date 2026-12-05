@@ -44,7 +44,7 @@ For this class project, registration accepts `"role": "admin"` to create an admi
 
 Import `postman_collection.json` into Postman. It contains requests for registration, login, attendance, reports, and a couple of access checks. The collection is included in the submitted files; no run results or screenshots were included.
 
-## Links
+
 
 - GitHub repository: https://github.com/Deepak8987/student-
 - Render service: no live URL was included in the submitted files.
